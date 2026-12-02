@@ -23,7 +23,7 @@
     <project path="vendor/partner_gms" name="android_vendor_partner_gms" remote="WF-DT-Sapphire" revision="microg" />
 
     <!-- Dolby -->
-    <project path="hardware/dolby" name="hardware_dolby" remote="AngelPlace" revision="16" />
+    <project path="hardware/dolby" name="hardware_dolby" remote="WF-DT-Sapphire" revision="lineage-23.2" />
 
     <!-- Hardware -->
     <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="LineageOS" revision="lineage-23.2" />
