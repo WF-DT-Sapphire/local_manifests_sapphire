@@ -20,9 +20,6 @@
   <!-- MicroG -->
   <project path="vendor/partner_gms" name="android_vendor_partner_gms" remote="lineageos4microg" revision="master" />
 
-  <!-- ViPER4AndroidFX -->
-  <project path="packages/apps/ViPER4AndroidFX" name="packages_apps_ViPER4AndroidFX" remote="TogoFire" revision="v4a" />
-
   <!-- Dolby -->
   <project path="hardware/dolby" name="hardware_dolby" remote="WF-DT-Sapphire" revision="lineage-23.2" />
 
