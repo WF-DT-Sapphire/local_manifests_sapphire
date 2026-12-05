@@ -26,4 +26,8 @@
 
     <!-- Hardware -->
     <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="LineageOS" revision="lineage-23.2" />
+
+    <!-- Apps -->
+    <project path="packages/apps/Gramophone" name="packages_apps_Gramophone" remote="WF-DT-Sapphire" revision="lineage-23.2" />
+    <project path="packages/apps/Titanium" name="packages_apps_Titanium" remote="WF-DT-Sapphire" revision="lineage-23.2" />
 </manifest>
