@@ -17,6 +17,9 @@
   <!-- Vendor -->
   <project path="vendor/xiaomi/sapphire" name="vendor_xiaomi_sapphire" remote="WF-DT-Sapphire" revision="lineage-24.0" />
 
+  <!-- MicroG -->
+  <project path="vendor/partner_gms" name="android_vendor_partner_gms" remote="lineageos4microg" revision="master" />
+
   <!-- Dolby -->
   <project path="hardware/dolby" name="hardware_dolby" remote="WF-DT-Sapphire" revision="lineage-23.2" />
 
