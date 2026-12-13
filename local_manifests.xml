@@ -19,6 +19,9 @@
     <project path="vendor" name="keys-for-lineage20" remote="WF-DT-Sapphire" revision="main" />
 
 
+    <!-- MicroG -->
+    <project path="vendor/partner_gms" name="android_vendor_partner_gms" remote="WF-DT-Sapphire" revision="microg" />
+
     <!-- Dolby -->
     <project path="hardware/dolby" name="hardware_dolby" remote="WF-DT-Sapphire" revision="lineage-23.2" />
 
