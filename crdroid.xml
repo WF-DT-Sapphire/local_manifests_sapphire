@@ -3,7 +3,7 @@
 
     <!-- Remotes -->
     <remote name="WF-DT-Sapphire" fetch="https://github.com/WF-DT-Sapphire" clone-depth="1" />
-    <remote name="LineageOS" fetch="https://github.com/LineageOS" clone-depth="1" />
+    <remote name="crdroid" fetch="https://github.com/crdroidandroid" clone-depth="1" />
 
     <!-- Kernel -->
     <project path="kernel/xiaomi/sapphire" name="kernel_xiaomi_sapphire" remote="WF-DT-Sapphire" revision="lineage-23.2" />
@@ -18,13 +18,12 @@
     <project path="vendor/xiaomi/sapphire" name="vendor_xiaomi_sapphire" remote="WF-DT-Sapphire" revision="lineage-23.2" />
     <project path="vendor" name="keys-for-lineage20" remote="WF-DT-Sapphire" revision="main" />
 
-
-    <!-- MicroG -->
-    <project path="vendor/partner_gms" name="android_vendor_partner_gms" remote="WF-DT-Sapphire" revision="microg" />
+    <!-- GApps (MindTheGapps) -->
+    <project path="vendor/gapps" name="vendor_gapps" remote="WF-DT-Sapphire" revision="baklava" />
 
     <!-- Dolby -->
     <project path="hardware/dolby" name="hardware_dolby" remote="WF-DT-Sapphire" revision="lineage-23.2" />
 
     <!-- Hardware -->
-    <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="LineageOS" revision="lineage-23.2" />
+    <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="crdroid" revision="16.0" />
 </manifest>
